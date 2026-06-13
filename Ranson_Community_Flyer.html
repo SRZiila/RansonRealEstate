@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ranson & Charles Town, WV — Your Complete Community Guide 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a1a0f; --bg2:#0f2018; --bg3:#132219; --bg4:#162d1e;
+  --border:#1e3a27; --border2:#2a5030;
+  --green:#7ecb8f; --green2:#a8e0b0; --green3:#4ec8a0; --green4:#2e8044;
+  --amber:#f9d050; --amber2:#c9932a;
+  --river:#3a7fa8; --river2:#7dbcd4;
+  --cream:#eef2e0; --muted:#a8c8b0; --dim:#4a7a52; --dimmer:#2a4a30;
+  --red:#d85a30; --blue:#185fa5; --purple:#534ab7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--cream);line-height:1.6;overflow-x:hidden}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,26,15,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:0 2rem}
+.nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:0;height:52px}
+.nav-brand{font-size:.75rem;font-weight:700;color:var(--green);letter-spacing:.08em;margin-right:auto;white-space:nowrap}
+.nav-brand span{color:var(--dim);font-weight:400;margin-left:6px}
+.nav-links{display:flex;gap:0}
+.nav-links a{font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--dim);text-decoration:none;padding:0 12px;height:52px;display:flex;align-items:center;border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap}
+.nav-links a:hover,.nav-links a.active{color:var(--green);border-bottom-color:var(--green)}
+
+/* ── LAYOUT ── */
+.container{max-width:1100px;margin:0 auto;padding:0 2rem}
+section{padding:5rem 0;border-bottom:1px solid var(--border)}
+.eyebrow{font-size:.65rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--green);margin-bottom:.7rem}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:900;color:var(--cream);line-height:1.05;margin-bottom:.6rem}
+.section-title em{font-style:italic;color:var(--muted)}
+.section-intro{font-size:1rem;color:var(--muted);max-width:640px;line-height:1.75;margin-bottom:2rem}
+.sub-label{font-size:.65rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--green);margin:1.8rem 0 .8rem;padding-bottom:.4rem;border-bottom:1px solid var(--border)}
+
+/* ── HERO ── */
+#hero{padding:0;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(160deg,#061009 0%,#0a1a0f 40%,#122218 70%,#1a3825 100%);position:relative;overflow:hidden}
+.hero-bg-svg{position:absolute;inset:0;pointer-events:none;opacity:.15}
+.hero-body{position:relative;z-index:1;padding:4rem 2rem 3rem;max-width:1100px;margin:0 auto;width:100%}
+.hero-badge{display:inline-block;background:var(--green);color:var(--bg);font-size:.6rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 14px;border-radius:20px;margin-bottom:1.2rem}
+.hero-h1{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,6vw,5rem);font-weight:900;line-height:1.0;color:var(--cream);margin-bottom:.5rem}
+.hero-h1 em{font-style:italic;color:var(--muted)}
+.hero-sub{font-size:1.05rem;color:var(--muted);max-width:580px;margin-bottom:2.5rem;font-weight:300;line-height:1.75}
+.stats-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:8px;overflow:hidden;margin-bottom:1.5rem}
+.stat-cell{background:var(--bg3);padding:1rem .8rem;text-align:center}
+.stat-num{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:700;color:var(--green2);line-height:1;display:block}
+.stat-lbl{font-size:.6rem;color:var(--dim);text-transform:uppercase;letter-spacing:.07em;margin-top:3px;display:block}
+.promise-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border-radius:8px;overflow:hidden;border:1px solid var(--border)}
+.promise-cell{background:var(--bg4);padding:1.2rem 1.4rem}
+.promise-num{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--amber);display:block;line-height:1}
+.promise-lbl{font-size:.85rem;color:var(--muted);margin-top:.4rem;line-height:1.45;display:block}
+.scroll-hint{display:flex;align-items:center;gap:.5rem;font-size:.65rem;color:var(--dim);text-transform:uppercase;letter-spacing:.1em;margin-top:1.5rem;animation:bob 2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+
+/* ── MAP SECTION ── */
+#map{background:var(--bg2)}
+.map-svg-wrap{background:#060f08;border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-bottom:1.5rem}
+.hub-table{width:100%;border-collapse:collapse;font-size:.95rem}
+.hub-table th{background:var(--green4);color:var(--cream);padding:10px 14px;text-align:left;font-size:.78rem;font-weight:700;letter-spacing:.05em}
+.hub-table td{padding:12px 14px;border-bottom:1px solid var(--border);color:var(--muted);vertical-align:middle}
+.hub-table tr:last-child td{border-bottom:none}
+.hub-table tr:nth-child(even) td{background:rgba(15,32,24,.5)}
+.hub-time{font-weight:800;font-size:1rem;color:var(--green);white-space:nowrap}
+.hub-name{font-weight:700;color:var(--cream);font-size:1rem}
+.bottom-panels{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.5rem}
+.info-panel{border-radius:8px;padding:1.2rem 1.4rem}
+.info-panel.green{background:#0c2a14;border:1px solid var(--border2)}
+.info-panel.blue{background:#0c1e30;border:1px solid rgba(60,120,170,.35)}
+.info-panel-title{font-size:.65rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin-bottom:.7rem}
+.info-panel.green .info-panel-title{color:var(--green)}
+.info-panel.blue .info-panel-title{color:var(--river2)}
+.info-panel p{font-size:.9rem;color:var(--muted);line-height:1.65}
+.tax-row{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px solid var(--border);font-size:.9rem}
+.tax-row:last-child{border-bottom:none}
+.tax-label{color:var(--cream)}
+.tax-val{font-weight:700;color:var(--green3)}
+.tax-note{font-size:.75rem;color:var(--dim);margin-top:.5rem}
+
+/* ── EMPLOYERS ── */
+#employers{background:var(--bg)}
+.sector-hdr{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cream);padding:7px 12px;border-radius:4px;margin:1.3rem 0 .6rem;display:inline-block}
+.emp-row{display:flex;align-items:center;gap:12px;background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:12px 16px;margin-bottom:5px}
+.emp-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.emp-info{flex:1}
+.emp-co{font-size:1rem;font-weight:700;color:var(--cream)}
+.emp-det{font-size:.8rem;color:var(--muted);margin-top:2px}
+.emp-cnt{font-size:.95rem;font-weight:700;color:var(--green2);white-space:nowrap}
+
+/* ── SHOPPING ── */
+#shopping{background:var(--bg2)}
+.shop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1.5rem}
+.shop-card{background:var(--bg4);border:1px solid var(--border2);border-radius:8px;padding:1.1rem}
+.shop-card-title{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--green);margin-bottom:.8rem}
+.shop-item{font-size:.9rem;color:var(--muted);padding:4px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.shop-item:last-child{border-bottom:none}
+.retail-row{display:flex;align-items:baseline;gap:12px;background:var(--bg4);border:1px solid var(--border2);border-radius:6px;padding:9px 14px;margin-bottom:4px}
+.retail-name{font-weight:700;color:var(--cream);font-size:.95rem;min-width:200px;flex-shrink:0}
+.retail-det{font-size:.82rem;color:var(--muted)}
+
+/* ── SCHOOLS ── */
+#schools{background:var(--bg)}
+.school-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(78,200,160,.1);border:1px solid rgba(78,200,160,.35);border-radius:6px;padding:6px 12px;font-size:.8rem;color:var(--green3);margin-bottom:1rem}
+.school-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.school-card{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:1.1rem;border-top:3px solid}
+.school-card.elem{border-top-color:var(--green3)}
+.school-card.mid{border-top-color:var(--amber)}
+.school-card.high{border-top-color:#e08040}
+.school-card-title{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em;margin-bottom:.8rem}
+.school-card.elem .school-card-title{color:var(--green3)}
+.school-card.mid .school-card-title{color:var(--amber)}
+.school-card.high .school-card-title{color:#e08040}
+.school-name{font-size:.9rem;font-weight:700;color:var(--cream);padding:4px 0;border-bottom:1px solid var(--border)}
+.school-name:last-child{border-bottom:none}
+.school-sub{font-size:.75rem;color:var(--muted);font-weight:400}
+
+/* ── PARKS ── */
+#parks{background:var(--bg2)}
+.parks-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.park-card{background:var(--bg4);border:1px solid var(--border2);border-radius:8px;padding:1rem;display:flex;gap:.9rem}
+.park-icon{font-size:1.4rem;flex-shrink:0;padding-top:1px}
+.park-name{font-size:1rem;font-weight:700;color:var(--cream);margin-bottom:3px}
+.park-desc{font-size:.82rem;color:var(--muted);line-height:1.55}
+.tag{display:inline-block;font-size:.62rem;font-weight:700;padding:2px 8px;border-radius:10px;background:rgba(126,203,143,.12);color:var(--green);margin-top:4px;margin-right:3px}
+
+/* ── COMMUNITIES ── */
+#communities{background:var(--bg)}
+.comm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.comm-card{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:1.1rem}
+.comm-name{font-size:1rem;font-weight:700;color:var(--cream);margin-bottom:2px}
+.comm-bld{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--green);margin-bottom:.5rem}
+.comm-desc{font-size:.82rem;color:var(--muted);line-height:1.5}
+.comm-price{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:var(--amber);margin-top:.4rem}
+
+/* ── HARPERS FERRY ── */
+#harpers{background:linear-gradient(180deg,#060e14 0%,#0a1820 50%,var(--bg) 100%)}
+.hf-hero{background:linear-gradient(135deg,#0c2030,#0a1a10);border:1px solid rgba(60,120,170,.35);border-radius:12px;padding:2rem;margin-bottom:2rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.hf-quote{font-family:'Playfair Display',serif;font-size:1.3rem;font-style:italic;color:var(--river2);line-height:1.4;margin-bottom:.8rem}
+.hf-body{font-size:.9rem;color:var(--muted);line-height:1.7}
+.hf-stats{display:flex;flex-direction:column;gap:0}
+.hf-stat{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;border-bottom:1px solid rgba(60,120,170,.2)}
+.hf-stat:last-child{border-bottom:none}
+.hf-val{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--amber)}
+.hf-key{font-size:.82rem;color:var(--river2);text-align:right}
+.trails-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-bottom:2rem}
+.trail-card{background:var(--bg3);border:1px solid;border-radius:8px;padding:1.1rem;transition:transform .2s}
+.trail-card:hover{transform:translateY(-2px)}
+.trail-card.easy{border-color:rgba(78,200,160,.4)}
+.trail-card.mod{border-color:rgba(201,160,40,.4)}
+.trail-card.hard{border-color:rgba(220,110,50,.4)}
+.t-badge{font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em;padding:2px 8px;border-radius:10px;display:inline-block;margin-bottom:.5rem}
+.easy .t-badge{background:rgba(78,200,160,.12);color:var(--green3)}
+.mod  .t-badge{background:rgba(201,160,40,.12);color:var(--amber)}
+.hard .t-badge{background:rgba(220,110,50,.12);color:#e08040}
+.t-name{font-size:1rem;font-weight:700;color:var(--cream);margin-bottom:3px}
+.t-meta{font-size:.72rem;color:var(--dim);margin-bottom:.5rem}
+.t-desc{font-size:.83rem;color:var(--muted);line-height:1.55}
+.t-hl{font-size:.78rem;color:var(--amber);font-weight:700;margin-top:.5rem}
+
+/* ── RIVERS ── */
+#rivers{background:var(--bg2)}
+.river-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-bottom:2rem}
+.river-card{background:linear-gradient(135deg,#0c2030,#0a1a10);border:1px solid rgba(60,120,170,.3);border-radius:8px;padding:1.2rem;transition:border-color .2s}
+.river-card:hover{border-color:var(--river2)}
+.r-icon{font-size:1.6rem;margin-bottom:.5rem}
+.r-name{font-size:1rem;font-weight:700;color:var(--cream);margin-bottom:.4rem}
+.r-desc{font-size:.83rem;color:var(--muted);line-height:1.6}
+.r-tag{display:inline-block;font-size:.62rem;font-weight:700;padding:2px 8px;border-radius:10px;border:1px solid rgba(125,190,210,.3);color:var(--river2);margin-top:4px;margin-right:3px}
+.seasons-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
+.season-card{background:var(--bg3);border-radius:8px;padding:1.1rem;border-top:3px solid}
+.season-card.sp{border-top-color:#78c878}.season-card.su{border-top-color:var(--amber)}.season-card.fa{border-top-color:#c86030}.season-card.wi{border-top-color:var(--river2)}
+.season-name{font-size:.95rem;font-weight:700;color:var(--cream);margin-bottom:.6rem}
+.season-item{font-size:.82rem;color:var(--muted);padding:3px 0;border-bottom:1px solid var(--border)}
+.season-item:last-child{border-bottom:none}
+
+/* ── CTA ── */
+#cta{background:linear-gradient(135deg,var(--bg4),var(--bg3));border-top:1px solid var(--green4);text-align:center;padding:5rem 2rem}
+.cta-q{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3.5vw,2.8rem);font-style:italic;color:var(--cream);line-height:1.25;max-width:750px;margin:0 auto 1rem}
+.cta-q em{color:var(--muted)}
+.cta-sub{font-size:1rem;color:var(--muted);max-width:580px;margin:.8rem auto 2rem;line-height:1.7}
+.cta-stats{display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;margin:2rem 0}
+.cta-item .cv{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--amber)}
+.cta-item .ck{font-size:.65rem;color:var(--dim);text-transform:uppercase;letter-spacing:.09em;margin-top:2px}
+.comp-table{width:100%;max-width:800px;border-collapse:collapse;margin:2rem auto;text-align:left}
+.comp-table th{background:var(--green4);color:var(--cream);padding:10px 14px;font-size:.82rem;font-weight:700}
+.comp-table td{padding:10px 14px;border-bottom:1px solid var(--border);font-size:.9rem;color:var(--muted)}
+.comp-table tr:last-child td{border-bottom:none}
+.comp-table tr:nth-child(even) td{background:rgba(15,32,24,.5)}
+.good{color:var(--green) !important;font-weight:700}
+.sources-box{background:#0c1e30;border:1px solid rgba(60,120,170,.3);border-radius:8px;padding:1.2rem 1.6rem;max-width:800px;margin:1.5rem auto 0;display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;text-align:left}
+.src-quote{font-size:.9rem;font-style:italic;color:var(--river2);line-height:1.5;margin-bottom:.5rem}
+.src-body{font-size:.8rem;color:var(--muted);line-height:1.6}
+.src-title{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--green);margin-bottom:.5rem}
+.src-list{font-size:.78rem;color:var(--dim);line-height:1.7}
+
+/* ── FOOTER ── */
+footer{background:#050e07;padding:1.2rem 2rem;border-top:1px solid var(--border)}
+.foot-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+.foot-name{font-size:.8rem;font-weight:700;color:var(--muted)}
+.foot-disc{font-size:.65rem;color:var(--dimmer);font-style:italic;text-align:center;flex:1;padding:0 1rem}
+.foot-copy{font-size:.65rem;color:var(--dimmer)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  nav{display:none}
+  .stats-strip,.promise-strip{grid-template-columns:repeat(3,1fr)}
+  .shop-grid,.school-grid,.trails-grid,.river-grid,.comm-grid{grid-template-columns:1fr 1fr}
+  .hf-hero{grid-template-columns:1fr}
+  .seasons-grid{grid-template-columns:1fr 1fr}
+  .bottom-panels{grid-template-columns:1fr}
+  .sources-box{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .stats-strip{grid-template-columns:repeat(3,1fr)}
+  .promise-strip,.shop-grid,.school-grid,.trails-grid,.river-grid,.comm-grid,.parks-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+<div class="nav-inner">
+  <div class="nav-brand">Ranson &amp; Charles Town, WV <span>Community Guide 2026</span></div>
+  <div class="nav-links">
+    <a href="#hero">Overview</a>
+    <a href="#map">Map</a>
+    <a href="#employers">Employers</a>
+    <a href="#shopping">Shopping</a>
+    <a href="#schools">Schools</a>
+    <a href="#parks">Parks</a>
+    <a href="#communities">Homes</a>
+    <a href="#harpers">Harpers Ferry</a>
+    <a href="#rivers">Rivers</a>
+    <a href="#cta">Why Live Here</a>
+  </div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <svg class="hero-bg-svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+    <defs><linearGradient id="rg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#3a7fa8;stop-opacity:0"/><stop offset="50%" style="stop-color:#3a7fa8;stop-opacity:1"/><stop offset="100%" style="stop-color:#3a7fa8;stop-opacity:0"/></linearGradient></defs>
+    <path d="M0,420 Q300,360 500,430 T900,390 T1200,420" fill="none" stroke="url(#rg)" stroke-width="2" opacity=".7"><animate attributeName="d" values="M0,420 Q300,360 500,430 T900,390 T1200,420;M0,410 Q300,400 500,400 T900,430 T1200,400;M0,420 Q300,360 500,430 T900,390 T1200,420" dur="10s" repeatCount="indefinite"/></path>
+    <path d="M0,680 L200,520 L350,610 L520,420 L680,530 L840,370 L980,480 L1100,420 L1200,490 L1200,800 L0,800Z" fill="#091608" opacity=".75"/>
+    <path d="M0,760 L280,660 L460,720 L680,630 L900,700 L1100,650 L1200,690 L1200,800 L0,800Z" fill="#060f09" opacity=".88"/>
+  </svg>
+  <div class="hero-body">
+    <div class="hero-badge">Pacific Realty Investor · Community Overview 2026</div>
+    <h1 class="hero-h1">Ranson &amp; Charles Town, WV<br><em>Your Complete Community.</em></h1>
+    <p class="hero-sub">Work 30 minutes away. Come home to everything you need — national park trails, full-service retail, top schools, and a community that punches well above its price point.</p>
+    <div class="stats-strip">
+      <div class="stat-cell"><span class="stat-num">25K+</span><span class="stat-lbl">Active jobs nearby</span></div>
+      <div class="stat-cell"><span class="stat-num">5</span><span class="stat-lbl">Employment hubs ≤65 min</span></div>
+      <div class="stat-cell"><span class="stat-num">8 mi</span><span class="stat-lbl">To national park</span></div>
+      <div class="stat-cell"><span class="stat-num">367K sf</span><span class="stat-lbl">Regional shopping</span></div>
+      <div class="stat-cell"><span class="stat-num">16</span><span class="stat-lbl">Public schools</span></div>
+      <div class="stat-cell"><span class="stat-num">3.3–3.9%</span><span class="stat-lbl">WV state income tax</span></div>
+    </div>
+    <div class="promise-strip">
+      <div class="promise-cell"><span class="promise-num">30 min</span><span class="promise-lbl">Commute to Martinsburg &amp; Hagerstown — your closest employment clusters</span></div>
+      <div class="promise-cell"><span class="promise-num">$0 toll</span><span class="promise-lbl">No DC Beltway — every corridor bypasses I-495 entirely</span></div>
+      <div class="promise-cell"><span class="promise-num">30–40% less</span><span class="promise-lbl">Home prices vs comparable Northern Virginia communities at the same commute distance</span></div>
+    </div>
+    <div class="scroll-hint">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 9l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      Explore what's outside your door
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section id="map">
+<div class="container">
+  <p class="eyebrow">Location Advantage · Regional Commuter Hub</p>
+  <h2 class="section-title">Five Markets. <em>One Address.</em></h2>
+  <p class="section-intro">Ranson and Charles Town sit at the geographic crossroads of WV, VA, and MD — giving residents commuter access to five distinct employment clusters without ever touching the DC Beltway.</p>
+  <div class="map-svg-wrap">
+    <svg viewBox="0 0 900 340" width="100%" style="display:block">
+      <rect width="900" height="340" fill="#060f08"/>
+      <line x1="40" y1="90" x2="430" y2="20" stroke="#1e3020" stroke-width="0.5" stroke-dasharray="10,6"/>
+      <line x1="60" y1="250" x2="620" y2="250" stroke="#1e3020" stroke-width="0.5" stroke-dasharray="10,6"/>
+      <text x="50" y="55" fill="#2a4a2c" font-size="11" font-family="Inter,Arial">WEST VIRGINIA</text>
+      <text x="50" y="290" fill="#2a4a2c" font-size="11" font-family="Inter,Arial">VIRGINIA</text>
+      <text x="490" y="238" fill="#2a4a2c" font-size="11" font-family="Inter,Arial">MARYLAND</text>
+      <!-- Spokes -->
+      <line x1="360" y1="174" x2="200" y2="148" stroke="#f9d050" stroke-width="2" stroke-dasharray="6,4" opacity=".85"/>
+      <line x1="363" y1="163" x2="367" y2="78" stroke="#4ec8a0" stroke-width="2" stroke-dasharray="6,4" opacity=".85"/>
+      <line x1="378" y1="158" x2="535" y2="110" stroke="#F0997B" stroke-width="2" stroke-dasharray="6,4" opacity=".85"/>
+      <line x1="385" y1="185" x2="572" y2="240" stroke="#AFA9EC" stroke-width="2" stroke-dasharray="6,4" opacity=".85"/>
+      <line x1="343" y1="185" x2="172" y2="224" stroke="#85B7EB" stroke-width="2" stroke-dasharray="6,4" opacity=".85"/>
+      <!-- Center -->
+      <circle cx="365" cy="175" r="26" fill="#f9d050" opacity=".15"/>
+      <circle cx="365" cy="175" r="19" fill="#f9d050"/>
+      <text x="365" y="171" text-anchor="middle" fill="#0a1a0f" font-size="9" font-weight="bold" font-family="Inter,Arial">Ranson /</text>
+      <text x="365" y="183" text-anchor="middle" fill="#0a1a0f" font-size="9" font-weight="bold" font-family="Inter,Arial">Chas. Town</text>
+      <!-- Martinsburg -->
+      <circle cx="192" cy="142" r="14" fill="#f9d050"/>
+      <text x="80" y="136" fill="#f9d050" font-size="10" font-weight="bold" font-family="Inter,Arial">Martinsburg / Inwood</text>
+      <text x="80" y="149" fill="#f9d050" font-size="9" font-family="Inter,Arial">15–20 min · US-9 / I-81</text>
+      <!-- Hagerstown -->
+      <circle cx="368" cy="72" r="13" fill="#4ec8a0"/>
+      <text x="388" y="70" fill="#4ec8a0" font-size="10" font-weight="bold" font-family="Inter,Arial">Hagerstown, MD</text>
+      <text x="388" y="82" fill="#4ec8a0" font-size="9" font-family="Inter,Arial">30 min · I-81 North</text>
+      <!-- Frederick -->
+      <circle cx="544" cy="106" r="13" fill="#F0997B"/>
+      <text x="562" y="104" fill="#F0997B" font-size="10" font-weight="bold" font-family="Inter,Arial">Frederick, MD</text>
+      <text x="562" y="116" fill="#F0997B" font-size="9" font-family="Inter,Arial">45 min · US-340 E</text>
+      <!-- Loudoun -->
+      <circle cx="580" cy="242" r="13" fill="#AFA9EC"/>
+      <text x="598" y="239" fill="#AFA9EC" font-size="10" font-weight="bold" font-family="Inter,Arial">Loudoun / Ashburn, VA</text>
+      <text x="598" y="251" fill="#AFA9EC" font-size="9" font-family="Inter,Arial">55–65 min · VA-9 / US-7</text>
+      <!-- Winchester -->
+      <circle cx="164" cy="220" r="13" fill="#85B7EB"/>
+      <text x="22" y="217" fill="#85B7EB" font-size="10" font-weight="bold" font-family="Inter,Arial">Winchester, VA</text>
+      <text x="22" y="229" fill="#85B7EB" font-size="9" font-family="Inter,Arial">35 min · US-340 SW</text>
+      <!-- Shields -->
+      <rect x="246" y="154" width="32" height="16" rx="3" fill="#1a3a8a"/><text x="262" y="165" text-anchor="middle" fill="white" font-size="9" font-weight="bold" font-family="Inter,Arial">I-81</text>
+      <rect x="294" y="190" width="44" height="16" rx="3" fill="#1a3a8a"/><text x="316" y="201" text-anchor="middle" fill="white" font-size="9" font-weight="bold" font-family="Inter,Arial">US-340</text>
+      <rect x="462" y="200" width="36" height="16" rx="3" fill="#1a3a8a"/><text x="480" y="211" text-anchor="middle" fill="white" font-size="9" font-weight="bold" font-family="Inter,Arial">VA-9</text>
+      <text x="14" y="330" fill="#2a4a2c" font-size="9" font-family="Inter,Arial">All five corridors bypass I-495 · No DC Beltway on any route</text>
+    </svg>
+  </div>
+  <table class="hub-table">
+    <thead><tr><th>Employment Hub</th><th>Drive Time</th><th>Route</th><th>Key Sectors</th></tr></thead>
+    <tbody>
+      <tr><td class="hub-name" style="color:#f9d050">Martinsburg / Inwood, WV</td><td class="hub-time">15–20 min</td><td>US-9 / I-81</td><td>Amazon FC · P&amp;G · Clorox · WVU Medicine · CBP · ATF</td></tr>
+      <tr><td class="hub-name" style="color:#4ec8a0">Hagerstown, MD</td><td class="hub-time">30 min</td><td>I-81 North</td><td>Meritus Health · Logistics / distribution · Manufacturing</td></tr>
+      <tr><td class="hub-name" style="color:#85B7EB">Winchester, VA</td><td class="hub-time">35 min</td><td>US-340 SW</td><td>Valley Health · State/local govt · Retail services</td></tr>
+      <tr><td class="hub-name" style="color:#F0997B">Frederick, MD</td><td class="hub-time">45 min</td><td>US-340 East</td><td>Fort Detrick · Biotech · I-270 federal corridor</td></tr>
+      <tr><td class="hub-name" style="color:#AFA9EC">Loudoun / Ashburn, VA</td><td class="hub-time">55–65 min</td><td>VA-9 → US-7</td><td>Data centers · AWS · Defense/intel · Dulles tech corridor</td></tr>
+    </tbody>
+  </table>
+  <div class="bottom-panels">
+    <div class="info-panel green">
+      <div class="info-panel-title">Outdoor Backyard — 8 Miles Away</div>
+      <p>Harpers Ferry National Historical Park puts 20+ miles of hiking, two national rivers, whitewater rafting, ziplining, and the Appalachian Trail minutes from your front door. NoVA residents drive 90 minutes for this on weekends. You live here.</p>
+    </div>
+    <div class="info-panel blue">
+      <div class="info-panel-title">WV Tax Advantage vs Neighbors</div>
+      <div class="tax-row"><span class="tax-label">WV effective rate ($60–120K)</span><span class="tax-val">3.3–3.9% ✓ LOWEST</span></div>
+      <div class="tax-row"><span class="tax-label">Virginia top bracket</span><span style="color:var(--muted)">5.75%</span></div>
+      <div class="tax-row"><span class="tax-label">Maryland state + county avg</span><span style="color:var(--muted)">7.0–8.0%+</span></div>
+      <div class="tax-note">A $90K household saves ~$1,600/yr vs VA and ~$3,600/yr vs MD</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- EMPLOYERS -->
+<section id="employers">
+<div class="container">
+  <p class="eyebrow">Major Employers · Martinsburg / Inwood Metro · Jun 2026</p>
+  <h2 class="section-title">25,495 Jobs. <em>Hiring Now.</em></h2>
+  <p class="section-intro">Federal law enforcement, healthcare, blue-chip manufacturing, and e-commerce logistics — five recession-resistant sectors giving this community extraordinary employment depth.</p>
+
+  <span class="sector-hdr" style="background:#c04020">🏥 HEALTHCARE — #1 EMPLOYER · $1.1B ECONOMIC IMPACT · 500 NEW JOBS COMING</span>
+  <div class="emp-row"><div class="emp-dot" style="background:#c04020"></div><div class="emp-info"><div class="emp-co">WVU Medicine — Berkeley Medical Center</div><div class="emp-det">Martinsburg · 260-bed hospital · $260M expansion underway · 50,000 ER visits/yr · 169 open Indeed roles Jun 2026</div></div><div class="emp-cnt">900+ staff</div></div>
+  <div class="emp-row"><div class="emp-dot" style="background:#c04020"></div><div class="emp-info"><div class="emp-co">WVU Medicine — Jefferson Medical Center</div><div class="emp-det">Ranson / Charles Town · Regional expansion adding 500 jobs · Primary &amp; specialty care network</div></div><div class="emp-cnt">500+ staff</div></div>
+  <div class="emp-row"><div class="emp-dot" style="background:#c04020"></div><div class="emp-info"><div class="emp-co">VA Medical Center Martinsburg</div><div class="emp-det">Federal hospital · Veterans healthcare · Full federal benefits · Stable long-tenure workforce</div></div><div class="emp-cnt">400–600</div></div>
+
+  <span class="sector-hdr" style="background:#1060a0">📦 LOGISTICS &amp; DISTRIBUTION — FAST-GROWING I-81 CORRIDOR</span>
+  <div class="emp-row"><div class="emp-dot" style="background:#1060a0"></div><div class="emp-info"><div class="emp-co">Amazon Fulfillment Center (BWI5)</div><div class="emp-det">Martinsburg · #1 hiring employer Glassdoor Jun 2026 · 261 open roles · $21/hr entry · Area manager &amp; senior ops careers</div></div><div class="emp-cnt">1,000–2,000</div></div>
+  <div class="emp-row"><div class="emp-dot" style="background:#1060a0"></div><div class="emp-info"><div class="emp-co">Dot Foods · Orgill Inc. · LKQ Corporation</div><div class="emp-det">Food redistribution · Hardware wholesale distribution · Auto parts logistics · All top Glassdoor employers in region</div></div><div class="emp-cnt">450–900</div></div>
+
+  <span class="sector-hdr" style="background:#0a5a38">⚙ MANUFACTURING — BLUE-CHIP CONSUMER BRANDS</span>
+  <div class="emp-row"><div class="emp-dot" style="background:#0a5a38"></div><div class="emp-info"><div class="emp-co">Procter &amp; Gamble — Tabler Station Plant</div><div class="emp-det">Inwood · Dawn, Bounce, Swiffer, Downy production · $21.37–$37.57/hr wage range · Built-in career advancement</div></div><div class="emp-cnt">500–1,000</div></div>
+  <div class="emp-row"><div class="emp-dot" style="background:#0a5a38"></div><div class="emp-info"><div class="emp-co">The Clorox Company · Cornerstone Building Brands</div><div class="emp-det">Martinsburg · Household products &amp; building materials manufacturing · Active hiring on Indeed Jun 2026</div></div><div class="emp-cnt">350–700</div></div>
+
+  <span class="sector-hdr" style="background:#4040a0">🏛 FEDERAL GOVERNMENT — CBP RANKED #1 GLASSDOOR HIRER JUN 2026</span>
+  <div class="emp-row"><div class="emp-dot" style="background:#4040a0"></div><div class="emp-info"><div class="emp-co">US Customs &amp; Border Protection (CBP)</div><div class="emp-det">#1 hiring employer on Glassdoor Jun 2026 · Federal law enforcement · $60–90K salary band · Full federal benefits</div></div><div class="emp-cnt">500–800</div></div>
+  <div class="emp-row"><div class="emp-dot" style="background:#4040a0"></div><div class="emp-info"><div class="emp-co">ATF National Facility · US Coast Guard Maritime Center</div><div class="emp-det">Martinsburg · Federal law enforcement support &amp; maritime law administrative operations</div></div><div class="emp-cnt">300–600</div></div>
+  <div class="emp-row"><div class="emp-dot" style="background:#4040a0"></div><div class="emp-info"><div class="emp-co">Berkeley &amp; Jefferson County Government / Schools</div><div class="emp-det">Combined largest public-sector employer · Teachers, administrators, public safety personnel</div></div><div class="emp-cnt">2,000+</div></div>
+
+  <span class="sector-hdr" style="background:#2a5818">🎓 EDUCATION</span>
+  <div class="emp-row"><div class="emp-dot" style="background:#2a5818"></div><div class="emp-info"><div class="emp-co">Shepherd University · Eastern WV Community &amp; Technical College</div><div class="emp-det">Shepherdstown (10 min) · Faculty, admin, facilities · Micro-credential workforce programs · Allied health pathways</div></div><div class="emp-cnt">500–800</div></div>
+</div>
+</section>
+
+<!-- SHOPPING -->
+<section id="shopping">
+<div class="container">
+  <p class="eyebrow">Shopping, Dining &amp; Daily Life</p>
+  <h2 class="section-title">Everything You Need. <em>Minutes from Home.</em></h2>
+  <p class="section-intro">The Potomac Marketplace is a 367,000 sq ft regional shopping center on Route 9 — anchoring a full corridor of national brands, dining, services, and daily essentials all within 5 minutes.</p>
+  <div class="sub-label">THE POTOMAC MARKETPLACE · 367,000 SF · ROUTE 9 &amp; OAK LEE DR, RANSON</div>
+  <div class="shop-grid">
+    <div class="shop-card">
+      <div class="shop-card-title">⚓ Anchor Retail</div>
+      <div class="shop-item">🛒 Kohl's (with Sephora inside)</div>
+      <div class="shop-item">🔨 Home Depot</div>
+      <div class="shop-item">🛍 Weis Markets &amp; Gas</div>
+      <div class="shop-item">🐾 Petco</div>
+      <div class="shop-item">👗 Marshalls / TJ Maxx</div>
+    </div>
+    <div class="shop-card">
+      <div class="shop-card-title">🍽 Dining &amp; Food</div>
+      <div class="shop-item">🥖 Panera Bread</div>
+      <div class="shop-item">🏆 Glory Days Grill</div>
+      <div class="shop-item">🤠 Roy Rogers</div>
+      <div class="shop-item">☕ Dunkin' / Baskin Robbins</div>
+      <div class="shop-item">🍕 Ledo Pizza · Subway</div>
+    </div>
+    <div class="shop-card">
+      <div class="shop-card-title">🏦 Services</div>
+      <div class="shop-item">🛡 State Farm Insurance</div>
+      <div class="shop-item">✂ Hair Cuttery</div>
+      <div class="shop-item">🏦 City National Bank</div>
+      <div class="shop-item">📱 AT&amp;T · Verizon</div>
+      <div class="shop-item">👔 Executive Cleaners</div>
+    </div>
+  </div>
+  <div class="sub-label">MORE ALONG ROUTE 9 &amp; CHARLES TOWN</div>
+  <div class="retail-row"><span class="retail-name">🛒 Walmart Supercenter</span><span class="retail-det">96 Patrick Henry Way, Charles Town · 6am–11pm · Full grocery, pharmacy, auto center</span></div>
+  <div class="retail-row"><span class="retail-name">☕ Starbucks</span><span class="retail-det">Multiple drive-through locations on Route 9 · Quick morning stop before the commute</span></div>
+  <div class="retail-row"><span class="retail-name">🍔 Five Guys · Chick-fil-A</span><span class="retail-det">Ranson · Both rated top quick-service restaurants in area on Yelp 2026</span></div>
+  <div class="retail-row"><span class="retail-name">🍔 McDonald's · Wendy's · Taco Bell · Burger King</span><span class="retail-det">Full fast-food corridor along Route 9 — every major chain within 2 miles</span></div>
+  <div class="retail-row"><span class="retail-name">⛽ Wawa (multiple locations)</span><span class="retail-det">Fresh food, coffee, fuel · 24-hour · #1 rated convenience store in region on Yelp 2026</span></div>
+  <div class="retail-row"><span class="retail-name">💊 CVS Pharmacy · Rite Aid</span><span class="retail-det">Multiple locations · 24-hour pharmacy options in the immediate area</span></div>
+  <div class="retail-row"><span class="retail-name">🐾 PetSmart · Petco</span><span class="retail-det">Route 9 corridor · Full pet supply, grooming, and veterinary services</span></div>
+  <div class="retail-row"><span class="retail-name">🎰 Hollywood Casino · Charles Town Races</span><span class="retail-det">Live thoroughbred racing + casino + dining · 4M+ visitors/year · 1 mile from Potomac Marketplace</span></div>
+</div>
+</section>
+
+<!-- SCHOOLS -->
+<section id="schools">
+<div class="container">
+  <p class="eyebrow">Education · Jefferson County Schools</p>
+  <h2 class="section-title">16 Schools. <em>4-Star District.</em></h2>
+  <p class="section-intro">Jefferson County Schools is rated 4 of 5 stars and ranked 17th of 55 WV districts by SchoolDigger. C.W. Shipley Elementary holds a 5-star state rating with 70%+ proficiency in math and ELA.</p>
+  <div class="school-badge">★ 16 Schools · 8,682 Students · Ranked 17th of 55 WV Districts</div>
+  <div class="school-grid">
+    <div class="school-card elem">
+      <div class="school-card-title">Elementary Schools (PK–5)</div>
+      <div class="school-name">Ranson Elementary<div class="school-sub">245 Ranson Campus Blvd</div></div>
+      <div class="school-name">C.W. Shipley Elementary ⭐<div class="school-sub">5-star state · Top 10 WV · 70%+ proficiency</div></div>
+      <div class="school-name">Blue Ridge Elementary</div>
+      <div class="school-name">South Jefferson Elementary</div>
+      <div class="school-name">T.A. Lowery · Page-Jackson Elementary</div>
+      <div class="school-name">North Jefferson Elementary</div>
+    </div>
+    <div class="school-card mid">
+      <div class="school-card-title">Middle / Intermediate</div>
+      <div class="school-name">Wright Denny Intermediate<div class="school-sub">Grades 3–5 · Charles Town</div></div>
+      <div class="school-name">Charles Town Junior High<div class="school-sub">Grades 6–8</div></div>
+      <div class="school-name">Wildwood Middle School</div>
+      <div class="school-name">Shepherdstown Middle School</div>
+      <div class="school-name">Harpers Ferry Junior High</div>
+    </div>
+    <div class="school-card high">
+      <div class="school-card-title">High Schools &amp; College</div>
+      <div class="school-name">Washington High School<div class="school-sub">Charles Town · 1,384 enrolled</div></div>
+      <div class="school-name">Jefferson High School<div class="school-sub">Shenandoah Jct · 12 state baseball titles</div></div>
+      <div class="school-name">Blue Ridge Comm. &amp; Tech College</div>
+      <div class="school-name">Shepherd University<div class="school-sub">Shepherdstown · 10 min drive</div></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- PARKS -->
+<section id="parks">
+<div class="container">
+  <p class="eyebrow">Parks &amp; Recreation · City of Ranson</p>
+  <h2 class="section-title">Outside Your Door. <em>Every Day.</em></h2>
+  <p class="section-intro">Ranson maintains a full suite of city parks and recreation facilities — sports courts, nature trails, youth fields, golf, and a new indoor basketball facility under design.</p>
+  <div class="parks-grid">
+    <div class="park-card"><div class="park-icon">🏀</div><div><div class="park-name">Ranson Civic Center</div><div class="park-desc">Basketball courts, batting cages, pickleball courts, playground. Annual Youth Block Party with free school supplies for residents.</div><span class="tag">Pickleball</span><span class="tag">Basketball</span><span class="tag">Batting Cages</span></div></div>
+    <div class="park-card"><div class="park-icon">🏈</div><div><div class="park-name">Charles C. Marcus Field</div><div class="park-desc">Full-size football field, concession stand, press box, 900-person seating. Jefferson County Youth Football League home field — behind Potomac Marketplace.</div><span class="tag">Youth Football</span></div></div>
+    <div class="park-card"><div class="park-icon">🌿</div><div><div class="park-name">Flowing Springs Nature Park</div><div class="park-desc">Nature trail stretching from the Home Depot to Flowing Springs Road. Walking, biking, birdwatching. Free and accessible year-round.</div><span class="tag">Trails</span><span class="tag">Birding</span></div></div>
+    <div class="park-card"><div class="park-icon">🎾</div><div><div class="park-name">Lance-Slusher Park</div><div class="park-desc">Tennis &amp; basketball courts, playground, open green space. Popular neighborhood family gathering spot throughout the week.</div><span class="tag">Tennis</span><span class="tag">Basketball</span></div></div>
+    <div class="park-card"><div class="park-icon">🚴</div><div><div class="park-name">WV Route 9 Bike Path</div><div class="park-desc">Dedicated multi-use trail along Route 9. Cycling, jogging, walking. Links neighborhoods to shopping and recreation corridors.</div><span class="tag">Cycling</span><span class="tag">Jogging</span></div></div>
+    <div class="park-card"><div class="park-icon">⛳</div><div><div class="park-name">Locust Hill Golf Course</div><div class="park-desc">Public 18-hole course less than 5 miles from Ranson. Scenic Shenandoah Valley views. Affordable daily fees and memberships.</div><span class="tag">18 Holes · Public</span></div></div>
+    <div class="park-card"><div class="park-icon">🏗</div><div><div class="park-name">New Basketball Facility <span style="color:var(--amber);font-size:.72rem">UPCOMING 2026–27</span></div><div class="park-desc">City-funded indoor basketball complex under design adjacent to Marcus Field. Adds covered year-round court space.</div><span class="tag">City-Funded</span><span class="tag">2026–27</span></div></div>
+    <div class="park-card"><div class="park-icon">🌳</div><div><div class="park-name">Old Town Community Gardens &amp; West End Park</div><div class="park-desc">Community garden, West End Park picnic areas, seasonal planting, and neighborhood events connecting Ranson residents year-round.</div><span class="tag">Community Garden</span></div></div>
+  </div>
+</div>
+</section>
+
+<!-- NEW COMMUNITIES -->
+<section id="communities">
+<div class="container">
+  <p class="eyebrow">New Home Communities · Active Construction · Jun 2026</p>
+  <h2 class="section-title">86–110+ New Homes <em>Being Built Now.</em></h2>
+  <p class="section-intro">Multiple national homebuilders are actively building in Ranson and Charles Town — from entry-level townhomes to spacious single-family communities, all at WV prices.</p>
+  <div class="comm-grid">
+    <div class="comm-card"><div class="comm-name">Red Clover Meadows</div><div class="comm-bld">Lennar · "Everything's Included"</div><div class="comm-desc">SF homes &amp; townhomes · 1,387–2,931 sq ft · Granite, smart home features standard · Multiple 2026 deliveries</div><div class="comm-price">$325K – $490K</div></div>
+    <div class="comm-card"><div class="comm-name">Huntwell West</div><div class="comm-bld">D.R. Horton</div><div class="comm-desc">SF homes · 2,148–2,500+ sq ft · Quartz counters · LVP floors · Smart home · May–Jun 2026 delivery dates available</div><div class="comm-price">$339K – $420K</div></div>
+    <div class="comm-card"><div class="comm-name">Sumter Ave Townhomes</div><div class="comm-bld">Maronda Homes / D.R. Horton</div><div class="comm-desc">St. Paul &amp; St. Peter plans · 2,000–2,349 sq ft · 4BR/3.5BA · Largest backyards in CT area · Model open at 54 Sumter Ave</div><div class="comm-price">$305K – $370K</div></div>
+    <div class="comm-card"><div class="comm-name">Shenandoah Springs</div><div class="comm-bld">Lennar</div><div class="comm-desc">Established master-planned community · Shenandoah Valley views · Near Harpers Ferry &amp; Charles Town historic district</div><div class="comm-price">$290K – $380K</div></div>
+    <div class="comm-card"><div class="comm-name">Essence at Stone Spring</div><div class="comm-bld">Stanley Martin Homes</div><div class="comm-desc">Newest Charles Town neighborhood 2026 · Modern floorplans · Community amenities · Targeting NoVA &amp; MD relocators</div><div class="comm-price">From $350K</div></div>
+    <div class="comm-card"><div class="comm-name">K. Hovnanian — Jefferson Terrace</div><div class="comm-bld">K. Hovnanian Homes</div><div class="comm-desc">Home office option · Large island kitchen · Second-floor loft · Farmhouse kitchen finishes available · Strong school district</div><div class="comm-price">$380K – $450K</div></div>
+  </div>
+</div>
+</section>
+
+<!-- HARPERS FERRY -->
+<section id="harpers">
+<div class="container">
+  <p class="eyebrow">Your Backyard · Harpers Ferry National Historical Park · 8 Miles Away</p>
+  <h2 class="section-title">Two Rivers. <em>One Backyard.</em></h2>
+  <p class="section-intro">Where the Shenandoah and Potomac meet the Blue Ridge, 8 miles from your front door. NoVA residents drive 90 minutes on weekends for what you step into on a Tuesday evening.</p>
+  <div class="hf-hero">
+    <div>
+      <div class="hf-quote">"The most dramatic river confluence in the mid-Atlantic — 8 miles from your driveway."</div>
+      <div class="hf-body">Harpers Ferry NHP sits at the tri-state junction of WV, VA, and MD. Over 20 miles of trails, two class-rated rivers, ziplining, kayaking, tubing, fishing, cycling, and snow tubing — all year round, all within 15 minutes. The Appalachian Trail's symbolic midpoint is here. The C&amp;O Canal Towpath runs 185 miles to Washington DC from this trailhead.</div>
+    </div>
+    <div class="hf-stats">
+      <div class="hf-stat"><span class="hf-val">8 mi</span><span class="hf-key">From Charles Town to park entrance</span></div>
+      <div class="hf-stat"><span class="hf-val">20+</span><span class="hf-key">Miles of hiking trails, all levels</span></div>
+      <div class="hf-stat"><span class="hf-val">2</span><span class="hf-key">National rivers: Shenandoah &amp; Potomac</span></div>
+      <div class="hf-stat"><span class="hf-val">185 mi</span><span class="hf-key">C&amp;O Canal Towpath to Washington DC</span></div>
+      <div class="hf-stat"><span class="hf-val">3</span><span class="hf-key">States visible from Maryland Heights summit</span></div>
+      <div class="hf-stat"><span class="hf-val">Top 2</span><span class="hf-key">Tubing rivers in the USA — USA Today</span></div>
+    </div>
+  </div>
+  <div class="sub-label">HIKING TRAILS — ALL SKILL LEVELS</div>
+  <div class="trails-grid">
+    <div class="trail-card mod"><span class="t-badge">Moderate · Signature</span><div class="t-name">Maryland Heights Trail</div><div class="t-meta">6.5 mi loop · 1,528 ft elevation · ~3.5 hrs</div><div class="t-desc">The crown jewel of Harpers Ferry. Climbs past Civil War earthworks to a stone fort summit with the most dramatic panoramic view in the mid-Atlantic — both rivers and three states visible at once.</div><div class="t-hl">★ Best overlook in the region — WV, VA &amp; MD from one summit</div></div>
+    <div class="trail-card hard"><span class="t-badge">Strenuous</span><div class="t-name">Loudoun Heights Trail</div><div class="t-meta">5.9–7.5 mi RT · Rugged terrain</div><div class="t-desc">Rocky switchbacks above the Shenandoah gorge into Virginia. Hardest and most rewarding hike in the park. Civil War fortifications throughout. Three-state panoramas from the ridgeline.</div><div class="t-hl">★ Three-state views — for serious weekend hikers</div></div>
+    <div class="trail-card easy"><span class="t-badge">Easy · Family</span><div class="t-name">Jefferson Rock &amp; Lower Town Loop</div><div class="t-meta">1.5 mi loop · 45 min · All ages</div><div class="t-desc">Perfect evening walk through the preserved 19th-century Lower Town to Jefferson Rock — where Thomas Jefferson declared the view "worth a voyage across the Atlantic." Appalachian Trail runs through here.</div><div class="t-hl">★ Appalachian Trail access · Great with kids of all ages</div></div>
+    <div class="trail-card mod"><span class="t-badge">Moderate</span><div class="t-name">Appalachian Trail — River Section</div><div class="t-meta">5 mi round trip · 700 ft elevation · ~2.5 hrs</div><div class="t-desc">Walk the 2,200-mile trail's symbolic midpoint. Ridgeline path with river glimpses through hardwood forest. The AT Conservancy HQ is here — the heart of America's most famous footpath.</div><div class="t-hl">★ Walk America's most famous trail from your backyard</div></div>
+    <div class="trail-card easy"><span class="t-badge">Easy · Riverside</span><div class="t-name">Virginius Island &amp; Canal Trail</div><div class="t-meta">1–2 mi · Flat · 30–60 min · All ages</div><div class="t-desc">Walk ruins of a 19th-century industrial island surrounded by the Shenandoah River on both sides. Connects to C&amp;O Canal and river access. Perfect with young children or as a quick after-work walk.</div><div class="t-hl">★ River-level views both sides · Ideal with young children</div></div>
+    <div class="trail-card mod"><span class="t-badge">Flat · Epic Distance</span><div class="t-name">C&amp;O Canal Towpath</div><div class="t-meta">185 miles total · Flat gravel · Day to multi-day</div><div class="t-desc">America's great flat linear trail along the Potomac — access point minutes from Charles Town. Bike or run for an hour or ride all the way to Washington DC. All-weather, year-round.</div><div class="t-hl">★ Flat, bikeable — runs all the way to Washington DC</div></div>
+  </div>
+</div>
+</section>
+
+<!-- RIVERS -->
+<section id="rivers">
+<div class="container">
+  <p class="eyebrow">On the Water · Shenandoah &amp; Potomac Rivers · Year-Round</p>
+  <h2 class="section-title">Six Ways to Use <em>Your Rivers.</em></h2>
+  <p class="section-intro">Where two legendary rivers meet, every weekend becomes an adventure. From lazy summer floats to Class III whitewater — all 10 minutes from your driveway.</p>
+  <div class="river-grid">
+    <div class="river-card"><div class="r-icon">🛟</div><div class="r-name">River Tubing</div><div class="r-desc">Rated Top 2 Tubing Rivers in USA by USA Today. Flat Shenandoah float for families or white-water Potomac thrills. Season passes available — make it a weekly summer ritual.</div><span class="r-tag">Top 2 USA</span><span class="r-tag">Season Passes</span><span class="r-tag">All Ages</span></div>
+    <div class="river-card"><div class="r-icon">🚣</div><div class="r-name">Whitewater Rafting</div><div class="r-desc">Class I–III rapids on both rivers. Guided trips year-round. Perfect for groups, first-timers, and families. River Riders and Harpers Ferry Adventure Center both operate here with 30+ years experience.</div><span class="r-tag">Class I–III</span><span class="r-tag">Year-Round</span><span class="r-tag">Guided</span></div>
+    <div class="river-card"><div class="r-icon">🏄</div><div class="r-name">Kayaking &amp; Canoeing</div><div class="r-desc">Rentals &amp; guided tours on both rivers. River &amp; Trail Outfitters runs "Boat &amp; Beer" and "Water to Wine" packages — paddle the Shenandoah then hit a local winery.</div><span class="r-tag">Rentals</span><span class="r-tag">Beer &amp; Wine Trail</span></div>
+    <div class="river-card"><div class="r-icon">🧗</div><div class="r-name">Zipline &amp; Aerial Adventure</div><div class="r-desc">7-zipline network through old-growth forest canopy, ending with a free-fall rappel. Aerial ropes courses at multiple levels. River Riders: 30+ years, most-booked group outing in the region.</div><span class="r-tag">7 Ziplines</span><span class="r-tag">Free-Fall Rappel</span><span class="r-tag">All Seasons</span></div>
+    <div class="river-card"><div class="r-icon">🎣</div><div class="r-name">Fishing</div><div class="r-desc">Smallmouth bass, catfish, and trout. Multiple free public access points in Jefferson County. Bank, kayak, and wade fishing all popular. Guided trips available from local outfitters.</div><span class="r-tag">Smallmouth Bass</span><span class="r-tag">Free Public Access</span></div>
+    <div class="river-card"><div class="r-icon">❄️</div><div class="r-name">Snow Tubing — Winter</div><div class="r-desc">Closest snow tubing to the entire DC metro area — 15 minutes from Ranson at River Riders. A winter amenity your NoVA neighbors drive 2+ hours for. Seasonal when conditions allow.</div><span class="r-tag">Closest to DC Metro</span><span class="r-tag">15 min away</span></div>
+  </div>
+  <div class="sub-label">YEAR-ROUND LIVING — FOUR SEASONS OF ADVENTURE</div>
+  <div class="seasons-grid">
+    <div class="season-card sp"><div class="season-name">🌸 Spring</div>
+      <div class="season-item">Wildflower blooms on Lower Town trails</div>
+      <div class="season-item">High river flows — best whitewater season</div>
+      <div class="season-item">AT thru-hiker season begins here</div>
+      <div class="season-item">Birding along C&amp;O Canal towpath</div>
+      <div class="season-item">Outdoor concerts &amp; historic events</div>
+    </div>
+    <div class="season-card su"><div class="season-name">☀️ Summer</div>
+      <div class="season-item">River tubing season in full swing</div>
+      <div class="season-item">Kayaking &amp; flat-water paddling</div>
+      <div class="season-item">Zipline &amp; aerial adventure tours</div>
+      <div class="season-item">Riverside camping at HF Campground</div>
+      <div class="season-item">Evening hikes for golden hour overlooks</div>
+    </div>
+    <div class="season-card fa"><div class="season-name">🍂 Fall</div>
+      <div class="season-item">Peak foliage — Blue Ridge turns crimson</div>
+      <div class="season-item">Maryland Heights Trail at its most stunning</div>
+      <div class="season-item">Prime fishing season on both rivers</div>
+      <div class="season-item">Harvest festivals in Charles Town</div>
+      <div class="season-item">C&amp;O cycling without summer heat</div>
+    </div>
+    <div class="season-card wi"><div class="season-name">❄️ Winter</div>
+      <div class="season-item">Snow tubing at River Riders (15 min)</div>
+      <div class="season-item">Uncrowded trails, icy overlook views</div>
+      <div class="season-item">Bald eagle sightings on Potomac</div>
+      <div class="season-item">Historic ghost tours, Lower Town</div>
+      <div class="season-item">Holiday events at Hollywood Casino</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <p class="eyebrow">The Bottom Line · Why Ranson &amp; Charles Town</p>
+  <div class="cta-q">"You commute 30 minutes to work.<br><em>The rest of your life lives right here."</em></div>
+  <p class="cta-sub">Ranson and Charles Town, WV deliver something rare in the mid-Atlantic: complete community infrastructure at West Virginia prices, with commuter access to five major employment hubs — and one of the most spectacular outdoor backyards on the East Coast just 8 miles away.</p>
+  <div class="cta-stats">
+    <div class="cta-item"><div class="cv">25,495</div><div class="ck">Active jobs within 65 min</div></div>
+    <div class="cta-item"><div class="cv">5</div><div class="ck">Employment hubs · No beltway</div></div>
+    <div class="cta-item"><div class="cv">367K sf</div><div class="ck">Regional shopping at your door</div></div>
+    <div class="cta-item"><div class="cv">16</div><div class="ck">Public schools · 4-star district</div></div>
+    <div class="cta-item"><div class="cv">8 mi</div><div class="ck">To national park &amp; 2 rivers</div></div>
+    <div class="cta-item"><div class="cv">30–40%</div><div class="ck">Below Northern Virginia prices</div></div>
+  </div>
+  <table class="comp-table">
+    <thead><tr><th>What You Get</th><th>Ranson / Charles Town, WV</th><th>Loudoun / Ashburn, VA</th></tr></thead>
+    <tbody>
+      <tr><td>Home price — comparable 3BR</td><td class="good">$290K – $420K</td><td>$600K – $900K+</td></tr>
+      <tr><td>State income tax (effective)</td><td class="good">3.3–3.9% — WV brackets</td><td>5.75% — VA top bracket</td></tr>
+      <tr><td>Property tax rate</td><td class="good">Low — WV bottom tier</td><td>High — NoVA top tier</td></tr>
+      <tr><td>Commute to Dulles / Ashburn tech</td><td>55–65 min via VA-9 (no beltway)</td><td>15–25 min local</td></tr>
+      <tr><td>National park access</td><td class="good">8 mi — Harpers Ferry NHP</td><td>60+ min to nearest NHP</td></tr>
+      <tr><td>River tubing / outdoor adventure</td><td class="good">10 min — Shenandoah &amp; Potomac (Top 2 USA)</td><td>60–90 min drive</td></tr>
+      <tr><td>Full-service regional mall</td><td class="good">367K sf Potomac Marketplace</td><td>Comparable (at higher cost)</td></tr>
+      <tr><td>School district rating</td><td class="good">4 of 5 stars · 17th / 55 WV</td><td>Competitive (at 2–3× home price)</td></tr>
+      <tr><td>Snow tubing · ziplines · rafting</td><td class="good">8–15 min — River Riders year-round</td><td>60–90 min drive</td></tr>
+    </tbody>
+  </table>
+  <div class="sources-box">
+    <div>
+      <div class="src-quote">"NoVA residents drive 90 minutes on weekends to tube the Shenandoah, hike Maryland Heights, and shop a full retail corridor. Ranson residents are already home."</div>
+      <div class="src-body">The community has everything: shopping, dining, schools, parks, healthcare, and the Harpers Ferry outdoor adventure zone — all accessible without leaving Jefferson County, WV.</div>
+    </div>
+    <div>
+      <div class="src-title">Data Sources</div>
+      <div class="src-list">Indeed.com · Glassdoor · Berkeley County Chamber<br>WVU Medicine FY24 · WV Tax Division (tax.wv.gov)<br>JCSWV.org · SchoolDigger · River Riders<br>Redfin / Homes.com · City of Ranson Parks &amp; Rec<br>All data as of June 2026</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+<div class="foot-inner">
+  <span class="foot-name">Sada RAJAGOPALAN · Pacific Realty Investor</span>
+  <span class="foot-disc">For informational purposes only. Not investment advice. Consult a licensed financial or real estate advisor before making any investment decision.</span>
+  <span class="foot-copy">© 2026 Pacific Realty Investor</span>
+</div>
+</footer>
+
+<script>
+// Scroll-spy nav
+const sections = document.querySelectorAll('section[id]');
+const links = document.querySelectorAll('.nav-links a');
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      links.forEach(l => l.classList.remove('active'));
+      const a = document.querySelector(`.nav-links a[href="#${e.target.id}"]`);
+      if(a) a.classList.add('active');
+    }
+  });
+}, {threshold: 0.35});
+sections.forEach(s => obs.observe(s));
+</script>
+</body>
+</html>
